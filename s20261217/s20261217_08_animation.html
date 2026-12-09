@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        div {
+            width: 100px;
+            height: 100px;
+            background: lightblue;
+            animation: myAnimation;
+            animation-duration: 4s;
+            animation-iteration-count: infinite;
+
+        }
+
+        @keyframes myAnimation {
+            0% {
+                background-color: lightblue;
+                transform: translate(0px,0px);
+            }
+
+            25% {
+                background-color: lightpink;
+                transform: translate(1000px,0px);
+            }
+
+            50% {
+                background-color: lightyellow;
+                transform: translate(1000px,500px);
+            }
+
+            75% {
+                background-color: lightyellow;
+                transform: translate(0px,500px);
+            }
+
+            100% {
+                background-color: lightblue;
+                transform: translate(0px,0px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box"></div>
+
+
+</body>
+
+</html>

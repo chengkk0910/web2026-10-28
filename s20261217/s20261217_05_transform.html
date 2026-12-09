@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .item {
+            width: 300px;
+            height: 300px;
+            background-color: lightblue;
+
+            transition: all 2s;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+
+            /* background-color: lightpink; */
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        .box1:hover {
+            transform: translate(150px, 500px) rotate(15deg) scale(1.3);
+            background-color: lightpink;
+
+
+        }
+
+        .box2:hover  {
+            transform: translate(0px, 500px) rotate(30deg) scale(1.3);
+            background-color: lightyellow;
+        }
+
+        .box3:hover  {
+            transform: translate(100px, -500px) rotate(45deg) scale(1.3);
+            background-color: lightgreen;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>
+        transform
+    </h2>
+    <br><br><br><br>
+    <div class="container">
+        <div class="item box1"></div>
+        <div class="item box2"></div>
+        <div class="item box3"></div>
+    </div>
+    <div class="box"></div>
+</body>
+
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #text-green {
+            color: darkgreen;
+        }
+
+        * {
+            color: red;
+        }
+
+        h1 {
+            color: blue;
+        }
+
+        .text-pink {
+            color: lightpink !important;
+        }
+
+        .text-pink {
+            color: lightgoldenrodyellow !important;
+        }
+
+        .text-pink {
+            color: darkred;
+        }
+
+        /* 在同條件 靠近程式碼 影響更重 */
+        /* 不同條件 id > class */
+        /* 少用id 多用class */
+
+        /* 強制更改 忽略 權重 */
+        /* *important */
+        /* 少用 容易出問題 */
+        
+    </style>
+</head>
+
+<body>
+    <h1>h1 text</h1>
+    <h1 class="text-pink">h1 text class</h1>
+    <h1 class="text-pink" id="text-green">h1 text class and id</h1>
+    text
+</body>
+
+</html>

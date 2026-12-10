@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <button type="button" id="hrefBtn">hrefBtn</button>
+    <button type="button" id="replaceBtn">replaceBtn</button>
+    <button type="button" id="reloadBtn">reloadBtn</button>
+    <button type="button" id="asignBtn">asignBtn</button>
+
+    <script>
+        // 1.bind
+        let hrefBtn = document.getElementById('hrefBtn');
+        let replaceBtn = document.getElementById('replaceBtn');
+        let reloadBtn = document.getElementById('reloadBtn');
+        let asignBtn = document.getElementById('asignBtn');
+
+        // 2.action
+        hrefBtn.addEventListener('click', function () {
+            console.log('hrefBtn ok');
+
+            // href porperty
+            window.location.href = 'https://www.w3schools.com/';
+        });
+
+        replaceBtn.addEventListener('click', function () {
+            console.log('replaceBtn ok');
+            // 重新整理 取代 無法回到上一頁
+
+            // replace() method
+            window.location.replace('https://www.w3schools.com/');
+        });
+
+        reloadBtn.addEventListener('click', function () {
+            console.log('reloadBtn ok');
+            window.location.reload();
+        });
+
+        asignBtn.addEventListener('click', function () {
+            console.log('asignBtn ok');
+            window.location.assign('https://www.w3schools.com/');
+        });
+
+        // python 轉址
+        // return redirect("https://www.google.com")
+
+        // laravel 轉址
+        // return redirect()->to("https://www.google.com");
+
+        // java 轉址
+        // response.sendRedirect("https://www.google.com");
+
+        // c++ 轉址
+        // redirect("https://www.google.com");
+
+        // c# 轉址
+        // redirect("https://www.google.com");
+
+        // php 轉址
+        // header("Location: https://www.google.com");
+
+        // js 轉址
+
+        // location.href  properties 可以回上一頁
+        // window.location.href = "https://www.google.com";
+        // window.location = "https://www.google.com";
+
+        // aasign() method 回上一頁
+        // window.location.assign("https://www.google.com");
+
+
+
+    </script>
+</body>
+
+</html>

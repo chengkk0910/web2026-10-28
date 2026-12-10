@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My title</title>
+</head>
+
+<body>
+
+    <button type="button" class="myBtn">myBtn</button>
+    <span class="mySpan">mySpan</span>
+
+    <!-- js script內 -->
+    <!-- css style內 -->
+    <script>
+
+        // let myWidth = window.innerWidth;
+        // let myHeight = window.innerHeight;
+        // console.log('myWidth', myWidth);
+        // console.log('myHeight', myHeight);
+
+        // 1.bind
+        let myBtn = document.querySelector('.myBtn');
+        let mySpan = document.querySelector('.mySpan');
+
+        console.log('myBtn', myBtn);
+        console.log('mySpan', mySpan);
+
+
+        // 2.action
+        // click myBtn
+        // mySpan show width height
+        
+        // myBtn click 執行 抓取 width height
+        myBtn.addEventListener('click', function () {
+            console.log('myBtn ok');
+            // console.log('myWidth', myWidth);
+            // console.log('myHeight', myHeight);
+
+            let myWidth = window.innerWidth;
+            let myHeight = window.innerHeight;
+
+            // 字串相加
+            // let myText = "123";
+            // let myText = "$v1 + $v2"; php
+            // esc 下方的符號
+            let myText = `${myWidth} , ${myHeight}`;
+            mySpan.innerText = myText;
+
+        });
+
+    </script>
+</body>
+
+</html>

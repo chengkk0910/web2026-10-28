@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Bootstrap Example</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- 載入bs -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- 載入 jquery -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+
+<body>
+
+    <div class="container mt-3">
+        <h2>最愛的一句話 JQUERY</h2>
+        <!-- form 記得要先移除掉 後續再提form  -->
+        <div class="mb-3 mt-3">
+            <label for="name">Name:</label>
+            <input value="kai" id="myName" type="text" class="form-control" id="name" placeholder="Enter name"
+                name="name">
+        </div>
+        <div class="mb-3 mt-3">
+            <label for="word">Word:</label>
+            <input value="全力以赴" id="myWord" type="text" class="form-control" id="word" placeholder="Enter word"
+                name="word">
+        </div>
+        <!-- a button -->
+        <!-- type button 會送出  -->
+        <button id="myBtn" type="button" class="btn btn-primary">Submit</button>
+    </div>
+
+    <!-- bs 三件套 -->
+    <div class="container mt-5">
+        <div class="row">
+            <div class="col">
+                <span id="mySpan">輸入名字與最愛的一句話</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 寫在 /body 上面 -->
+    <!-- 讓網頁讀取html css  -->
+    <!-- 最後讀js -->
+    <script>
+        // jquery 
+        $(document).ready(function () {
+            // 1.bind
+            let myName = $('#myName');
+            let myWord = $('#myWord');
+            let myBtn = $('#myBtn');
+            let mySpan = $('#mySpan');
+
+            console.log('myName', myName);
+            console.log('myWord', myWord);
+            console.log('myBtn', myBtn);
+            console.log('mySpan', mySpan);
+
+
+            // 2.action
+            // 安裝 jquery snippets vscode 延伸模組
+            // jqclick
+            myBtn.click(function (e) {
+                // form 禁止送出 method
+                e.preventDefault();
+
+                // 2.1 抓name
+                // 2.2 抓word
+
+                // 2.1 抓name
+                // js .value
+                // jquery val()
+                let tmpName = myName.val();
+                // 2.2 抓word
+                let tmpWord = myWord.val();
+                console.log('tmpName', tmpName);
+                console.log('tmpWord', tmpWord);
+
+                let result = `${tmpName} 最愛的一句話 ${tmpWord}`;
+                console.log('result', result);
+
+                // js .innerText
+                // jquery text()
+                mySpan.text(result);
+
+            });
+
+
+
+        });
+        // jquery end
+    </script>
+
+</body>
+
+</html>

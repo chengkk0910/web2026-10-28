@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Bootstrap Example</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- 載入bs -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- 載入 jquery -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <style>
+        .tv {
+            width: 100%;
+            height: 40vh;
+            background-color: lightblue;
+            border-radius: 30px;
+        }
+
+        .btns {
+            width: 100%;
+            height: 40vh;
+            background-color: lightblue;
+            border-radius: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <div class="container mt-5">
+        <div class="row">
+            <div class="col">
+                <div class="tv">
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container mt-5">
+        <div class="row">
+            <div class="col-12 col-sm-4 mb-3">
+                <!-- data-set -->
+                <div class="btns green-btn bg-success" data-color="bg-success">
+
+                </div>
+            </div>
+            <div class="col-12 col-sm-4 mb-3">
+                <div class="btns red-btn bg-danger" data-color="bg-danger">
+
+                </div>
+            </div>
+            <div class="col-12 col-sm-4 mb-3">
+                <div class="btns yellow-btn bg-warning" data-color="bg-warning">
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // jquery 
+        $(document).ready(function () {
+
+            // 1.bind
+            const tv = $('.tv');
+            const greenBtn = $('.green-btn');
+            const redBtn = $('.red-btn');
+            const yellowBtn = $('.yellow-btn');
+            const btns = $('.btns');
+
+            console.log('tv', tv);
+            console.log('greenBtn', greenBtn);
+            console.log('redBtn', redBtn);
+            console.log('yellowBtn', yellowBtn);
+
+            // 2.action
+
+            // 先炒一盤菜
+            // 先 id , 再 class
+            // 藏變數 data-color  
+            btns.click(function (e) {
+                console.log('btns ok');
+                // 抓這個btn東西
+                // this
+                console.log('this', this);
+                console.log('$(tihs)', $(this));
+
+                let tmpText = $(this).attr('data-color');
+                console.log('tmpText', tmpText);
+
+                // 字串組成
+                let tmpTextClass = `tv ${tmpText}`;
+                console.log('tmpTextClass', tmpTextClass);
+
+                // tv.attr('class', 'tv bg-success');
+                tv.attr('class', tmpTextClass);
+
+                // console.log('greenBtn ok');
+                // tv.attr('class', 'tv bg-success');
+            });
+
+            // greenBtn.click(function (e) {
+            //     console.log('greenBtn ok');
+            //     tv.attr('class', 'tv bg-success');
+            // });
+
+            // redBtn.click(function (e) {
+            //     console.log('redBtn ok');
+            //     tv.attr('class', 'tv bg-danger');
+            // });
+
+            // yellowBtn.click(function (e) {
+            //     console.log('yellowBtn ok');
+            //     tv.attr('class', 'tv bg-warning');
+            // });
+
+        });
+        // jquery end
+    </script>
+
+</body>
+
+</html>

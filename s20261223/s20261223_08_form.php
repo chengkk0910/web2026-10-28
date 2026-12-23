@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>小小計算</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+
+    <div class="container mt-3">
+        <h2>小小計算</h2>
+        <form action="./data.php" method="get">
+            <div class="mb-3 mt-3">
+                <label for="num1">Num1:</label>
+                <input value='100' type="num1" class="form-control" id="num1" placeholder="Enter num1" name="num1">
+            </div>
+            <div class="mb-3 mt-3">
+                <label for="num2">Num2:</label>
+                <input value="50" type="num2" class="form-control" id="num2" placeholder="Enter num2" name="num2">
+            </div>
+            <div class="mb-3 mt-3">
+                <label for="opt">Opt:</label>
+                <input value="+" type="opt" class="form-control" id="opt" placeholder="Enter opt" name="opt">
+            </div>
+
+            <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+    </div>
+
+</body>
+
+</html>

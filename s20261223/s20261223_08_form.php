@@ -16,15 +16,15 @@
         <form action="./data.php" method="get">
             <div class="mb-3 mt-3">
                 <label for="num1">Num1:</label>
-                <input value='100' type="num1" class="form-control" id="num1" placeholder="Enter num1" name="num1">
+                <input value='100' type="number" class="form-control" id="num1" placeholder="Enter num1" name="num1">
             </div>
             <div class="mb-3 mt-3">
                 <label for="num2">Num2:</label>
-                <input value="50" type="num2" class="form-control" id="num2" placeholder="Enter num2" name="num2">
+                <input value="50" type="number" class="form-control" id="num2" placeholder="Enter num2" name="num2">
             </div>
             <div class="mb-3 mt-3">
                 <label for="opt">Opt:</label>
-                <input value="+" type="opt" class="form-control" id="opt" placeholder="Enter opt" name="opt">
+                <input value="+" type="text" class="form-control" id="opt" placeholder="Enter opt" name="opt">
             </div>
 
             <button type="submit" class="btn btn-primary">Submit</button>

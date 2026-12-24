@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Bootstrap Example</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- 載入bs -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- 載入 jquery -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+
+<body>
+
+    <div class="container mt-3">
+        <h2>HTML TO JS Table</h2>
+        <p>The .table-bordered class adds borders on all sides of the table and the cells:</p>
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>Num1</th>
+                    <th>Num2</th>
+                    <th>Opt</th>
+                    <th>Result</th>
+
+                </tr>
+            </thead>
+            <tbody id="myTbody">
+                <tr>
+                    <td id="num1Column">100</td>
+                    <td id="num2Column">50</td>
+                    <td id="optColumn">+</td>
+                    <td id="resultColumn">150</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <script>
+            // jquery 
+            $(document).ready(function () {
+                // 1.優先作假資料
+                let data = {
+                    'num1': 1000,
+                    'num2': 500,
+                    'opt': '+'
+                };
+
+                // 2.把假資料 放上 html
+                // 1.bind
+                // const myTbody = $('#myTobdy');
+                const num1Column = $('#num1Column');
+                const num2Column = $('#num2Column');
+                const optColumn = $('#optColumn');
+                const resultColumn = $('#resultColumn');
+
+                console.log('resultColumn', resultColumn);
+
+
+                // 2.action
+                console.log('data', data);
+
+                // add data.result
+
+                data['result'] = data['num1'] + data['num2'];
+                console.log('data["result"]', data['result']);
+                console.log('data', data);
+
+                num1Column.text(data['num1']);
+                num2Column.text(data['num2']);
+                optColumn.text(data['opt']);
+                resultColumn.text(data['result']);
+
+
+            });
+            // jquery end
+        </script>
+
+</body>
+
+</html>

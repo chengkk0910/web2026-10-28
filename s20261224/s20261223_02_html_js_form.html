@@ -14,6 +14,7 @@
 
 <body>
 
+    <!-- input -->
     <div class="container mt-3">
         <h2>小小計算</h2>
         <form id="myForm" action="./data.php" method="get">
@@ -35,10 +36,11 @@
             <button type="submit" class="btn btn-primary">Submit</button>
         </form>
     </div>
+    <!-- input end -->
 
     <hr>
 
-
+    <!-- output -->
     <div class="container mt-3">
         <h2>HTML TO JS Table</h2>
         <p>The .table-bordered class adds borders on all sides of the table and the cells:</p>
@@ -68,74 +70,76 @@
                 </tr>
             </tbody>
         </table>
+    </div>
+    <!-- output end-->
 
-        <script>
-            // jquery 
-            $(document).ready(function () {
-                // 1.bind
-                const myForm = $('#myForm');
-                console.log('myForm', myForm);
-                const num1Column = $('#num1Column');
-                const num2Column = $('#num2Column');
-                const optColumn = $('#optColumn');
-                const resultColumn = $('#resultColumn');
+    <script>
+        // jquery 
+        $(document).ready(function () {
+            // 1.bind
+            const myForm = $('#myForm');
+            console.log('myForm', myForm);
+            const num1Column = $('#num1Column');
+            const num2Column = $('#num2Column');
+            const optColumn = $('#optColumn');
+            const resultColumn = $('#resultColumn');
 
-                // 1.1 抓到form
-                // 1.2 form num1 / num2 / opt value
+            // 1.1 抓到form
+            // 1.2 form num1 / num2 / opt value
+            // 1.3 result 
+            // 1.4 data to html
+
+            // 1.1 抓到form
+            myForm.submit(function (e) {
+                // 禁止 原始功能 (form送出)
+                e.preventDefault();
+                console.log('submit ok');
+                // find('class') 東西
+                // this 原生 js element
+                // $(this) jquery object
+                // typeof type
+
+                // 1.2 form num1 / num2 / opt
+                // string vs number
+                let num1InputValue = $(this).find('.num1Input').val();
+                let num2InputValue = $(this).find('.num2Input').val();
+                let optInputValue = $(this).find('.optInput').val();
+                // 轉型
+                let result = Number(num1InputValue) + Number(num2InputValue);
+
                 // 1.3 result 
+                console.log('num1InputValue', num1InputValue);
+                console.log('typeof(num1InputValue)', typeof (num1InputValue));
+                console.log('num2InputValue', num2InputValue);
+                console.log('optInputValue', optInputValue);
+
+                let data = {
+                    'num1': num1InputValue,
+                    'num2': num2InputValue,
+                    'opt': optInputValue,
+                    'result': result
+                };
+
+                console.log('data', data);
+
                 // 1.4 data to html
-
-                // 1.1 抓到form
-                myForm.submit(function (e) {
-                    // 禁止 原始功能 (form送出)
-                    e.preventDefault();
-                    console.log('submit ok');
-                    // find('class') 東西
-                    // this 原生 js element
-                    // $(this) jquery object
-                    // typeof type
-
-                    // 1.2 form num1 / num2 / opt
-                    // string vs number
-                    let num1InputValue = $(this).find('.num1Input').val();
-                    let num2InputValue = $(this).find('.num2Input').val();
-                    let optInputValue = $(this).find('.optInput').val();
-                    // 轉型
-                    let result = Number(num1InputValue) + Number(num2InputValue);
-
-                    // 1.3 result 
-                    console.log('num1InputValue', num1InputValue);
-                    console.log('typeof(num1InputValue)', typeof (num1InputValue));
-                    console.log('num2InputValue', num2InputValue);
-                    console.log('optInputValue', optInputValue);
-
-                    let data = {
-                        'num1': num1InputValue,
-                        'num2': num2InputValue,
-                        'opt': optInputValue,
-                        'result': result
-                    };
-
-                    console.log('data', data);
-
-                    // 1.4 data to html
-                    num1Column.text(data['num1']);
-                    num2Column.text(data['num2']);
-                    optColumn.text(data['opt']);
-                    resultColumn.text(data['result']);
-
-
-                });
-
-
-
-
-                // 2.action
+                num1Column.text(data['num1']);
+                num2Column.text(data['num2']);
+                optColumn.text(data['opt']);
+                resultColumn.text(data['result']);
 
 
             });
-            // jquery end
-        </script>
+
+
+
+
+            // 2.action
+
+
+        });
+        // jquery end
+    </script>
 
 </body>
 

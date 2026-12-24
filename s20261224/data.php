@@ -6,11 +6,13 @@ function dd($data)
     echo "</pre>";
 }
 
-$data = [
-    'num1' => 100,
-    'num2' => 50,
-    'opt' => '+'
-];
+// $data = [
+//     'num1' => 100,
+//     'num2' => 50,
+//     'opt' => '+'
+// ];
+
+$data = $_GET;
 
 
 // dd($data);

@@ -12,8 +12,11 @@ function dd($data)
 //     'opt' => '+'
 // ];
 
+// http://localhost/s20261224/data.php?num1=100&num2=50&opt=%2B
+
 $data = $_GET;
 
+$data['result'] = $data['num1'] + $data['num2'];
 
 // dd($data);
 

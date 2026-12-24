@@ -95,12 +95,13 @@
                 console.log('submit ok');
 
                 // formData
-                // let formData = myForm.serialize();
+                // let formData = myForm.serialize(); 抓出我有form資料
                 let formData = myForm.serializeArray();
 
                 // ajax
                 let url = './data.php';
 
+                // jqajax
                 $.ajax({
                     type: "get",
                     url: url,
@@ -109,6 +110,16 @@
                     success: function (res) {
                         console.log('res', res);
                         console.log('typeof(res)', typeof (res));
+
+                        let data = res;
+
+                        // js to html
+                        num1Column.text(data['num1']);
+                        num2Column.text(data['num2']);
+                        optColumn.text(data['opt']);
+                        resultColumn.text(data['result']);
+                        // js to html end
+
 
                     }
                 });
